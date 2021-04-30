@@ -6,9 +6,10 @@ Welcome to the forecastie wiki!
 
 [Code of Conduct](https://github.com/martykan/forecastie/blob/master/CODE-OF-CONDUCT.md)
 
-Download Links:
+### Download Links:
 
 [F-Droid](https://www.gnu.org/licenses/gpl-3.0.html)
+
 [Google Play](https://play.google.com/store/apps/details?id=com.casticalabs.forecastie)
 
 ### Licensing Information:
